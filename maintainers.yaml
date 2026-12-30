@@ -14,6 +14,8 @@ maintainers:
           - andrewsykim
           - rueian
           - MortalHappiness
+          - win5923
+          - machichima
       # Teams with "managed: false" are tracked for documentation only and are
       # excluded from CNCF resource provisioning.
       - name: "tsc"
@@ -29,12 +31,13 @@ maintainers:
         members:
           - davidxia
           - owenowenisme
-          - win5923
           - troychiu
           - ryanaoleary
+          - CheyuWu
+          - fscnick
+          - future-outlier
       - name: "triagers"
         managed: false
         members:
-          - CheyuWu
-          - machichima
-          - fscnick
+          - 400Ping
+          - justinyeh1995
